@@ -1,0 +1,681 @@
+[
+      {
+      "nome": "Sistema Solar 3D",
+      "descricao": "Um modelo 3D interativo do nosso sistema solar, fornecido pela NASA.",
+      "link": "https://eyes.nasa.gov/apps/solar-system/#/saturn/moons/tethys?embed=true",
+      "tipo": "modelo_3d"
+    },
+
+    {
+        "nome": "Sol",
+        "descricao": "A estrela central do nosso sistema solar, uma esfera quase perfeita de plasma quente.",
+        "link": "https://science.nasa.gov/sun/"
+    },
+    {
+      "nome": "Mercúrio",
+      "descricao": "Planeta mais próximo do Sol",
+      "link": "https://science.nasa.gov/mercury/"
+    },
+    {
+      "nome": "Vênus",
+      "descricao": "o planeta mais quente do sistema solar",
+      "link": "https://science.nasa.gov/venus/"
+    },
+    {
+      "nome": "Terra",
+      "descricao": "Nosso planeta, o único conhecido por abrigar vida.",
+      "link": "https://science.nasa.gov/earth/"
+    },
+    {
+      "nome": "Marte",
+      "descricao": "O planeta vermelho, conhecido por sua poeira de óxido de ferro.",
+      "link": "https://science.nasa.gov/mars/"
+    },
+    {
+      "nome": "Júpiter",
+      "descricao": "O maior planeta do nosso sistema solar, um gigante gasoso.",
+      "link": "https://science.nasa.gov/jupiter/"
+    },
+    {
+      "nome": "Saturno",
+      "descricao": "Conhecido por seus espetaculares anéis de gelo e rocha.",
+      "link": "https://science.nasa.gov/saturn/"
+    },
+    {
+      "nome": "Urano",
+      "descricao": "Um gigante de gelo que gira de lado, com uma inclinação de quase 98 graus.",
+      "link": "https://science.nasa.gov/uranus/"
+    },
+    {
+      "nome": "Netuno",
+      "descricao": "O planeta mais distante do Sol, um mundo escuro, frio e ventoso.",
+      "link": "https://science.nasa.gov/neptune/"
+    },
+
+  {
+    "nome": "Plutão",
+    "descricao": "Planeta anão e o maior objeto conhecido no Cinturão de Kuiper. É famoso por sua órbita altamente excêntrica e inclinada, e por seu sistema de cinco luas.",
+    "data_criacao": "1930",
+    "link": "https://solarsystem.nasa.gov/planets/dwarf-planets/pluto/overview/",
+    "tags": [
+      "planeta anão",
+      "KBO",
+      "objeto transnetuniano",
+      "sistema binário",
+      "geologia ativa"
+    ]
+  },
+  {
+    "nome": "Caronte",
+    "descricao": "A maior lua de Plutão, formando um sistema binário com o planeta anão. Possui uma proporção de massa excepcionalmente alta em relação ao seu primário.",
+    "data_criacao": "1978",
+    "link": "https://solarsystem.nasa.gov/moons/pluto-moons/charon/overview/",
+    "tags": [
+      "lua",
+      "sistema binário",
+      "KBO",
+      "Plutão",
+      "corpo gelado"
+    ]
+  },
+  {
+    "nome": "Ceres",
+    "descricao": "O maior objeto do cinturão de asteroides e o único planeta anão localizado no sistema solar interior. Foi explorado pela missão Dawn da NASA.",
+    "data_criacao": "1801",
+    "link": "https://solarsystem.nasa.gov/planets/dwarf-planets/ceres/overview/",
+    "tags": [
+      "planeta anão",
+      "asteroide",
+      "cinturão principal",
+      "água",
+      "corpo interno"
+    ]
+  },
+  {
+    "nome": "Titã",
+    "descricao": "A maior lua de Saturno e a única lua conhecida com uma atmosfera densa e lagos estáveis de hidrocarbonetos líquidos em sua superfície.",
+    "data_criacao": "1655",
+    "link": "https://solarsystem.nasa.gov/moons/saturn-moons/titan/overview/",
+    "tags": [
+      "lua",
+      "gigante gasoso",
+      "atmosfera densa",
+      "criovulcanismo",
+      "astrobiologia"
+    ]
+  },
+  {
+    "nome": "Europa",
+    "descricao": "Uma das luas galileanas de Júpiter, famosa por abrigar um vasto oceano de água líquida subsuperficial, tornando-a um alvo principal para a astrobiologia.",
+    "data_criacao": "1610",
+    "link": "https://solarsystem.nasa.gov/moons/jupiter-moons/europa/overview/",
+    "tags": [
+      "lua",
+      "oceano subsuperficial",
+      "Júpiter",
+      "astrobiologia",
+      "superfície gelada"
+    ]
+  },
+  {
+    "nome": "Ganimedes",
+    "descricao": "A maior lua do sistema solar e a única com seu próprio campo magnético. É maior que o planeta Mercúrio.",
+    "data_criacao": "1610",
+    "link": "https://solarsystem.nasa.gov/moons/jupiter-moons/ganymede/overview/",
+    "tags": [
+      "lua galileana",
+      "Júpiter",
+      "campo magnético",
+      "maior lua",
+      "oceano interno"
+    ]
+  },
+  {
+    "nome": "Io",
+    "descricao": "A lua mais vulcanicamente ativa do sistema solar, devido ao intenso aquecimento de maré causado pela gravidade de Júpiter e das outras luas galileanas.",
+    "data_criacao": "1610",
+    "link": "https://solarsystem.nasa.gov/moons/jupiter-moons/io/overview/",
+    "tags": [
+      "lua galileana",
+      "Júpiter",
+      "vulcanismo",
+      "sulfeto",
+      "energia de maré"
+    ]
+  },
+  {
+    "nome": "Encélado",
+    "descricao": "Uma pequena lua de Saturno que ejeta plumas de vapor de água e material gelado de sua região polar sul, indicando um oceano subsuperficial e potencial atividade hidrotérmica.",
+    "data_criacao": "1789",
+    "link": "https://solarsystem.nasa.gov/moons/saturn-moons/enceladus/overview/",
+    "tags": [
+      "lua",
+      "satélite gelado",
+      "plumas de vapor",
+      "oceano subglacial",
+      "astrobiologia"
+    ]
+  },
+  {
+    "nome": "Éris",
+    "descricao": "Planeta anão transnetuniano, descoberto em 2005. Foi o catalisador para a reclassificação de Plutão e a criação da categoria de 'planeta anão'.",
+    "data_criacao": "2005",
+    "link": "https://solarsystem.nasa.gov/planets/dwarf-planets/eris/overview/",
+    "tags": [
+      "planeta anão",
+      "objeto transnetuniano",
+      "disco disperso",
+      "KBO",
+      "orbita extrema"
+    ]
+  },
+  {
+    "nome": "Haumea",
+    "descricao": "Planeta anão transnetuniano conhecido por sua forma alongada elipsoidal, causada por sua rápida rotação. Possui um sistema de anéis e duas luas.",
+    "data_criacao": "2004",
+    "link": "https://solarsystem.nasa.gov/planets/dwarf-planets/haumea/overview/",
+    "tags": [
+      "planeta anão",
+      "KBO",
+      "corpo alongado",
+      "anel planetário",
+      "rotação rápida"
+    ]
+  },
+  {
+    "nome": "Makemake",
+    "descricao": "Um dos maiores planetas anões e membro do Cinturão de Kuiper clássico. Não possui atmosfera significativa detectada, mas tem uma cor avermelhada.",
+    "data_criacao": "2005",
+    "link": "https://solarsystem.nasa.gov/planets/dwarf-planets/makemake/overview/",
+    "tags": [
+      "planeta anão",
+      "KBO",
+      "vermelho",
+      "metano congelado",
+      "sem atmosfera"
+    ]
+  },
+  {
+    "nome": "Tritão",
+    "descricao": "A maior lua de Netuno. É única por sua órbita retrógrada (oposta à rotação de Netuno), sugerindo que foi um objeto capturado do Cinturão de Kuiper.",
+    "data_criacao": "1846",
+    "link": "https://solarsystem.nasa.gov/moons/neptune-moons/triton/overview/",
+    "tags": [
+      "lua capturada",
+      "Netuno",
+      "criovulcanismo",
+      "órbita retrógrada",
+      "KBO"
+    ]
+  },
+  {
+    "nome": "Vesta",
+    "descricao": "O segundo objeto mais massivo no cinturão de asteroides principal. É um protoplaneta diferenciado e foi visitado pela sonda Dawn da NASA.",
+    "data_criacao": "1807",
+    "link": "https://solarsystem.nasa.gov/asteroids-comets-meteors/asteroids/vesta/overview/",
+    "tags": [
+      "asteroide",
+      "protoplaneta",
+      "cinturão principal",
+      "missão Dawn",
+      "diferenciado"
+    ]
+  },
+  {
+    "nome": "Cometa Halley",
+    "descricao": "O mais famoso cometa periódico, visível a cada 75-76 anos. É um cometa de período curto que foi o primeiro a ser previsto para retornar.",
+    "data_criacao": "1705",
+    "link": "https://solarsystem.nasa.gov/asteroids-comets-meteors/comets/1p-halley/overview/",
+    "tags": [
+      "cometa",
+      "período curto",
+      "nuvem de Oort",
+      "sublimação",
+      "objeto gelado"
+    ]
+  },
+  {
+    "nome": "Cinturão de Kuiper",
+    "descricao": "Uma vasta região além da órbita de Netuno, contendo milhares de corpos gelados remanescentes da formação do sistema solar.",
+    "data_criacao": "1951",
+    "link": "https://solarsystem.nasa.gov/solar-system/kuiper-belt/overview/",
+    "tags": [
+      "região",
+      "objetos transnetunianos",
+      "KBO",
+      "formação planetária",
+      "população gelada"
+    ]
+  },
+  {
+    "nome": "2060 Quíron",
+    "descricao": "O primeiro centauro descoberto, orbitando entre Saturno e Urano. Centauros são pequenos corpos com órbitas instáveis que cruzam as órbitas dos planetas gigantes.",
+    "data_criacao": "1977",
+    "link": "https://www.iau.org/public/themes/centaurs/",
+    "tags": [
+      "centauro",
+      "asteroide",
+      "órbita instável",
+      "corpo gelado",
+      "transição"
+    ]
+  },
+  {
+    "nome": "Sedna",
+    "descricao": "Um objeto transnetuniano com uma órbita extremamente excêntrica, levando-o para longe do Sol, possivelmente influenciado por uma estrela vizinha ou Planeta Nove.",
+    "data_criacao": "2003",
+    "link": "https://solarsystem.nasa.gov/asteroids-comets-meteors/comets/90377-sedna/in-depth/",
+    "tags": [
+      "objeto transnetuniano",
+      "disco disperso",
+      "nuvem de Oort interna",
+      "órbita extrema",
+      "Planeta Nove"
+    ]
+  },
+  {
+    "nome": "Réia",
+    "descricao": "A segunda maior lua de Saturno. Sua densidade sugere um núcleo rochoso significativo e é notável por seu possível sistema de anéis muito tênue.",
+    "data_criacao": "1672",
+    "link": "https://solarsystem.nasa.gov/moons/saturn-moons/rhea/overview/",
+    "tags": [
+      "lua",
+      "satélite gelado",
+      "Saturno",
+      "anéis fracos",
+      "densidade"
+    ]
+  },
+  {
+    "nome": "Mimas",
+    "descricao": "Uma lua de Saturno conhecida por sua cratera de impacto gigante, Herschel, que a faz se assemelhar à Estrela da Morte da ficção científica.",
+    "data_criacao": "1789",
+    "link": "https://solarsystem.nasa.gov/moons/saturn-moons/mimas/overview/",
+    "tags": [
+      "lua",
+      "Saturno",
+      "Herschel",
+      "cratera",
+      "objeto pequeno"
+    ]
+  },
+  {
+    "nome": "Arrokoth (2014 MU69)",
+    "descricao": "Um objeto binário de contato localizado no Cinturão de Kuiper, visitado pela sonda New Horizons. É o objeto mais primitivo e distante já explorado por uma espaçonave.",
+    "data_criacao": "2014",
+    "link": "https://solarsystem.nasa.gov/missions/new-horizons/arrokoth/",
+    "tags": [
+      "KBO",
+      "objeto transnetuniano",
+      "New Horizons",
+      "binário de contato",
+      "primitivo"
+    ]
+  },
+  {
+    "nome": "Dactyl",
+    "descricao": "A primeira lua de asteroide confirmada. Orbita em torno do asteroide 243 Ida no cinturão principal, fornecendo informações sobre a formação de luas de asteroides.",
+    "data_criacao": "1993",
+    "link": "https://solarsystem.nasa.gov/asteroids-comets-meteors/asteroids/ida/in-depth/",
+    "tags": [
+      "lua de asteroide",
+      "cinturão principal",
+      "Ida",
+      "satélite menor",
+      "Galileo"
+    ]
+  },
+  {
+    "nome": "Iapetus",
+    "descricao": "Uma das maiores luas de Saturno, famosa por sua dicotomia de cores (um lado escuro e um lado brilhante) e uma crista equatorial proeminente.",
+    "data_criacao": "1671",
+    "link": "https://solarsystem.nasa.gov/moons/saturn-moons/iapetus/overview/",
+    "tags": [
+      "lua",
+      "Saturno",
+      "dicotomia de cor",
+      "crista equatorial",
+      "orbita inclinada"
+    ]
+  },
+  {
+    "nome": "Nuvem de Oort",
+    "descricao": "Uma esfera teórica de corpos gelados que envolve o sistema solar a distâncias de 2.000 a 100.000 UA. É a fonte da maioria dos cometas de longo período.",
+    "data_criacao": "1950",
+    "link": "https://solarsystem.nasa.gov/solar-system/oort-cloud/overview/",
+    "tags": [
+      "região",
+      "cometas",
+      "limite solar",
+      "gelo",
+      "longo período"
+    ]
+  },
+  {
+    "nome": "Pallas",
+    "descricao": "O terceiro maior objeto do cinturão de asteroides, notável por sua órbita altamente inclinada, dificultando a exploração por espaçonaves.",
+    "data_criacao": "1802",
+    "link": "https://solarsystem.nasa.gov/asteroids-comets-meteors/asteroids/2-pallas/in-depth/",
+    "tags": [
+      "asteroide",
+      "cinturão principal",
+      "órbita inclinada",
+      "irregular",
+      "protoplaneta"
+    ]
+  },
+  {
+    "nome": "Hygiea",
+    "descricao": "Um asteroide no cinturão principal. Apesar de ser o quarto maior em massa, é classificado como o planeta anão em potencial mais 'esférico' do cinturão.",
+    "data_criacao": "1849",
+    "link": "https://www.iau.org/public/themes/hygiea/",
+    "tags": [
+      "asteroide",
+      "planeta anão potencial",
+      "cinturão principal",
+      "esférico",
+      "corpo pequeno"
+    ]
+  },
+  {
+    "nome": "Calisto",
+    "descricao": "Uma das quatro maiores luas de Júpiter (satélites galileanos), notável por sua superfície densamente craterizada e geologia inativa, sugerindo um interior pouco diferenciado.",
+    "data_criacao": "1610",
+    "link": "https://solarsystem.nasa.gov/moons/jupiter-moons/callisto/in-depth/",
+    "tags": [
+      "Lua",
+      "Satélite Galileano",
+      "Corpo Gelo-Rochoso",
+      "Júpiter"
+    ]
+  },
+  {
+    "nome": "Fobos",
+    "descricao": "A maior e mais próxima das duas luas de Marte, caracterizada por uma forma irregular e órbitas muito baixas que a condenam a se desintegrar ou colidir com Marte em dezenas de milhões de anos.",
+    "data_criacao": "1877",
+    "link": "https://www.nasa.gov/feature/goddard/2021/phobos-a-very-weird-moon/",
+    "tags": [
+      "Lua",
+      "Satélite Marciano",
+      "Próximo de Marte",
+      "Corpo Irregular"
+    ]
+  },
+  {
+    "nome": "Deimos",
+    "descricao": "A menor e mais distante lua de Marte, possui uma superfície mais lisa do que Fobos devido ao preenchimento de suas crateras por detritos, dando-lhe uma aparência mais suave.",
+    "data_criacao": "1877",
+    "link": "https://solarsystem.nasa.gov/moons/mars-moons/deimos/in-depth/",
+    "tags": [
+      "Lua",
+      "Satélite Marciano",
+      "Corpo Pequeno",
+      "Exoesqueleto"
+    ]
+  },
+  {
+    "nome": "Miranda",
+    "descricao": "A menor das cinco principais luas de Urano, famosa por sua superfície caótica e variada, com grandes estruturas conhecidas como 'coronae', indicando intensa atividade geológica no passado.",
+    "data_criacao": "1948",
+    "link": "https://solarsystem.nasa.gov/moons/uranus-moons/miranda/in-depth/",
+    "tags": [
+      "Lua",
+      "Satélite Uraniano",
+      "Geologia Caótica",
+      "Corpo de Gelo"
+    ]
+  },
+  {
+    "nome": "Ariel",
+    "descricao": "Uma das maiores luas de Urano, possui vales extensos e sulcos que sugerem movimento geológico e expansão crustal em sua história, tornando-a uma das luas mais brilhantes de Urano.",
+    "data_criacao": "1851",
+    "link": "https://solarsystem.nasa.gov/moons/uranus-moons/ariel/in-depth/",
+    "tags": [
+      "Lua",
+      "Satélite Uraniano",
+      "Vale de Fendas",
+      "Corpo Gélido"
+    ]
+  },
+  {
+    "nome": "Oberon",
+    "descricao": "A segunda maior e mais externa das grandes luas de Urano, sua superfície é escura e antiga, com inúmeras crateras de impacto, incluindo uma montanha proeminente perto do equador.",
+    "data_criacao": "1787",
+    "link": "https://solarsystem.nasa.gov/moons/uranus-moons/oberon/in-depth/",
+    "tags": [
+      "Lua",
+      "Satélite Uraniano",
+      "Superfície Antiga",
+      "Corpo Escuro"
+    ]
+  },
+  {
+    "nome": "Umbriel",
+    "descricao": "A mais escura das grandes luas de Urano, caracterizada por uma superfície muito antiga e craterizada, com pouca evidência de atividade geológica passada, exceto por uma caldeira brilhante.",
+    "data_criacao": "1851",
+    "link": "https://solarsystem.nasa.gov/moons/uranus-moons/umbriel/in-depth/",
+    "tags": [
+      "Lua",
+      "Satélite Uraniano",
+      "Superfície Escura",
+      "Inativa"
+    ]
+  },
+  {
+    "nome": "Febe",
+    "descricao": "Uma lua irregular de Saturno, com movimento retrógrado, que se acredita ser um objeto capturado do Cinturão de Kuiper, e que é a fonte do anel externo e difuso de Saturno (anel Febe).",
+    "data_criacao": "1899",
+    "link": "https://solarsystem.nasa.gov/moons/saturn-moons/phoebe/in-depth/",
+    "tags": [
+      "Lua",
+      "Satélite Irregular",
+      "Órbita Retrógrada",
+      "Objeto Capturado"
+    ]
+  },
+  {
+    "nome": "Nereida",
+    "descricao": "A terceira maior lua de Netuno, famosa por ter uma das órbitas mais excêntricas de qualquer lua no Sistema Solar, variando drasticamente em distância de Netuno.",
+    "data_criacao": "1949",
+    "link": "https://solarsystem.nasa.gov/moons/neptune-moons/nereid/in-depth/",
+    "tags": [
+      "Lua",
+      "Satélite Neptuniano",
+      "Órbita Excêntrica",
+      "Corpo Irregular"
+    ]
+  },
+  {
+    "nome": "Himalia",
+    "descricao": "A maior lua irregular de Júpiter, líder do grupo Himalia de satélites, que possuem órbitas prógradas e distantes e provavelmente se originaram da quebra de um asteroide maior.",
+    "data_criacao": "1904",
+    "link": "https://solarsystem.nasa.gov/moons/jupiter-moons/himalia/in-depth/",
+    "tags": [
+      "Lua",
+      "Satélite Irregular",
+      "Grupo Himalia",
+      "Júpiter"
+    ]
+  },
+  {
+    "nome": "Epimeteu",
+    "descricao": "Uma das luas pastoras de Saturno, que compartilha uma órbita quase idêntica com Janus, trocando de lugar periodicamente em um fenômeno orbital único.",
+    "data_criacao": "1966",
+    "link": "https://solarsystem.nasa.gov/moons/saturn-moons/epimetheus/in-depth/",
+    "tags": [
+      "Lua",
+      "Satélite Pastor",
+      "Órbita Compartilhada",
+      "Saturno"
+    ]
+  },
+  {
+    "nome": "Orcus",
+    "descricao": "Um objeto transnetuniano grande e distante, classificado como um plutino devido à sua ressonância orbital de 2:3 com Netuno, e possui uma lua conhecida como Vanth.",
+    "data_criacao": "2004",
+    "link": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=90482",
+    "tags": [
+      "Objeto Transnetuniano",
+      "Plutino",
+      "Corpo Gelado",
+      "Sistema Binário"
+    ]
+  },
+  {
+    "nome": "Quaoar",
+    "descricao": "Um objeto grande do Cinturão de Kuiper, notável por ter um sistema de anel confirmado, e é considerado um dos maiores planetas anões potenciais, com uma lua chamada Weywot.",
+    "data_criacao": "2002",
+    "link": "https://solarsystem.nasa.gov/news/2311/what-is-quaoar/",
+    "tags": [
+      "Objeto Transnetuniano",
+      "Cinturão de Kuiper",
+      "Sistema de Anel",
+      "Planeta Anão Potencial"
+    ]
+  },
+  {
+    "nome": "243 Ida",
+    "descricao": "Um asteroide do Cinturão Principal, notável por ser o primeiro a ter uma lua descoberta (Dactyl), e foi visitado pela sonda Galileo em 1993, revelando uma forma alongada e irregular.",
+    "data_criacao": "1884",
+    "link": "https://solarsystem.nasa.gov/asteroids-comets-and-meteors/asteroids/243-ida/in-depth/",
+    "tags": [
+      "Asteroide",
+      "Cinturão Principal",
+      "Sistema Binário",
+      "Sonda Galileo"
+    ]
+  },
+  {
+    "nome": "433 Eros",
+    "descricao": "Um grande asteroide do tipo Amor, sendo um dos maiores objetos próximos da Terra, e o primeiro asteroide a ser orbitado e pousado por uma sonda (NEAR Shoemaker).",
+    "data_criacao": "1898",
+    "link": "https://solarsystem.nasa.gov/asteroids-comets-and-meteors/asteroids/433-eros/in-depth/",
+    "tags": [
+      "Asteroide",
+      "Próximo da Terra (NEA)",
+      "Missão NEAR",
+      "Tipo S"
+    ]
+  },
+  {
+    "nome": "4179 Toutatis",
+    "descricao": "Um asteroide com órbita caótica e altamente excêntrica que cruza as órbitas da Terra e de Marte, famoso por suas aproximações relativamente próximas com o nosso planeta.",
+    "data_criacao": "1989",
+    "link": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=4179",
+    "tags": [
+      "Asteroide",
+      "Próximo da Terra (NEA)",
+      "Órbita Excêntrica",
+      "Alvo Radar"
+    ]
+  },
+  {
+    "nome": "101955 Bennu",
+    "descricao": "Um asteroide da classe B, rico em carbono, que é o alvo da missão OSIRIS-REx da NASA, com o objetivo de coletar amostras e trazê-las de volta à Terra.",
+    "data_criacao": "1999",
+    "link": "https://www.nasa.gov/osiris-rex",
+    "tags": [
+      "Asteroide",
+      "Tipo B",
+      "Missão de Amostra",
+      "Próximo da Terra"
+    ]
+  },
+  {
+    "nome": "162173 Ryugu",
+    "descricao": "Um asteroide da classe C, rico em carbono, visitado e amostrado pela missão Hayabusa2 da JAXA, revelando uma estrutura em forma de pião e porosa.",
+    "data_criacao": "1999",
+    "link": "https://www.jaxa.jp/projects/hayabusa2/index_e.html",
+    "tags": [
+      "Asteroide",
+      "Tipo C",
+      "Missão de Amostra",
+      "JAXA"
+    ]
+  },
+  {
+    "nome": "99942 Apophis",
+    "descricao": "Um asteroide do tipo Aten que causou preocupação devido a um risco potencial (embora posteriormente descartado) de impacto com a Terra em 2029 e 2036. Será visitado pela sonda OSIRIS-APEX.",
+    "data_criacao": "2004",
+    "link": "https://www.nasa.gov/mission_pages/osiris-apex/main/",
+    "tags": [
+      "Asteroide",
+      "Risco de Impacto",
+      "Próximo da Terra",
+      "Tipo Aten"
+    ]
+  },
+  {
+    "nome": "67P/Churyumov-Gerasimenko",
+    "descricao": "Um cometa de curto período que foi o alvo da histórica missão Rosetta da ESA, que o orbitou e pousou o módulo Philae em sua superfície, revelando sua forma bilobada e irregular.",
+    "data_criacao": "1969",
+    "link": "https://www.esa.int/rosetta",
+    "tags": [
+      "Cometa",
+      "Período Curto",
+      "Missão Rosetta",
+      "Corpo Gelado"
+    ]
+  },
+  {
+    "nome": "Cometa Hale-Bopp (C/1995 O1)",
+    "descricao": "Um dos cometas mais observados do século XX, famoso por seu brilho e grande visibilidade a olho nu em 1997, possuindo um período orbital muito longo, de milhares de anos.",
+    "data_criacao": "1995",
+    "link": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=C%2F1995+O1",
+    "tags": [
+      "Cometa",
+      "Período Longo",
+      "Grande Cometa",
+      "Visualização Histórica"
+    ]
+  },
+  {
+    "nome": "Cometa Shoemaker-Levy 9 (D/1993 F2)",
+    "descricao": "Um cometa desintegrado que ganhou notoriedade por sua colisão espetacular com Júpiter em julho de 1994, sendo a primeira colisão observada de dois corpos do Sistema Solar.",
+    "data_criacao": "1993",
+    "link": "https://solarsystem.nasa.gov/resources/633/comet-shoemaker-levy-9-impacts-jupiter/",
+    "tags": [
+      "Cometa",
+      "Cometa Fragmentado",
+      "Colisão Histórica",
+      "Júpiter"
+    ]
+  },
+  {
+    "nome": "Cinturão Principal de Asteroides",
+    "descricao": "Região do Sistema Solar localizada aproximadamente entre as órbitas de Marte e Júpiter, contendo a grande maioria dos asteroides conhecidos, além de planetas anões potenciais.",
+    "data_criacao": "1801",
+    "link": "https://solarsystem.nasa.gov/solar-system/the-asteroid-belt/overview/",
+    "tags": [
+      "Região",
+      "Asteroides",
+      "Estrutura Orbital",
+      "Entre Marte e Júpiter"
+    ]
+  },
+  {
+    "nome": "Disco Disperso",
+    "descricao": "Uma região dinâmica de objetos transnetunianos, se estende para fora do Cinturão de Kuiper e contém corpos com órbitas extremamente excêntricas e inclinadas, impulsionadas pela influência gravitacional de Netuno.",
+    "data_criacao": "1996",
+    "link": "https://solarsystem.nasa.gov/solar-system/kuiper-belt/in-depth/",
+    "tags": [
+      "Região",
+      "Objeto Transnetuniano",
+      "Órbitas Excêntricas",
+      "Além de Netuno"
+    ]
+  },
+  {
+    "nome": "Vanth (Lua de Orcus)",
+    "descricao": "O único satélite conhecido do objeto transnetuniano Orcus, forma um sistema binário com o seu hospedeiro e é um dos maiores satélites conhecidos de um objeto transnetuniano menor.",
+    "data_criacao": "2005",
+    "link": "https://ssd.jpl.nasa.gov/sbdb.cgi?sstr=90482+Vanth",
+    "tags": [
+      "Lua",
+      "Satélite de TNO",
+      "Sistema Binário",
+      "Objeto Distante"
+    ]
+  }
+
+]

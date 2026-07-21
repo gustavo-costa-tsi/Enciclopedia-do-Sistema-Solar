@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enciclopédia do Sistema Solar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Enciclopédia do Sistema Solar</h1>
+        <div>
+            <input type="text" placeholder="Pesquise por planetas, luas, cometas...">
+            <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+
+        </div>
+    </header>
+    <main>
+        <section class="intro">
+            <h2>Descubra o que existe além da Terra</h2>
+            <p>Esta enciclopédia reúne planetas, luas, cometas e outros corpos do nosso Sistema Solar
+               em um só lugar. Use a busca no topo da página para encontrar algo específico, explore
+               o modelo 3D interativo abaixo para ver como tudo se move no espaço, e volte todos os
+               dias para conferir uma nova descoberta trazida direto da NASA.</p>
+        </section>
+
+        <section class="modelo-3d-fixo">
+            <article class="card">
+                <h2>Explore em 3D</h2>
+                <p>Gire, dê zoom e navegue por um modelo 3D interativo do nosso sistema solar,
+                   fornecido pela NASA. Ideal para visualizar o tamanho e a posição real dos planetas.</p>
+                <div class="model-3d-container">
+                    <iframe src="https://eyes.nasa.gov/apps/solar-system/#/saturn/moons/tethys?embed=true" title="Sistema Solar 3D" allowfullscreen></iframe>
+                </div>
+            </article>
+        </section>
+
+        <section class="resultados-busca">
+            <h2>Enciclopédia</h2>
+            <p id="mensagem-busca-vazia">Digite o nome de um planeta, lua ou cometa na busca acima
+               para ver suas informações aqui.</p>
+            <div class="card-container">
+                <!-- Os resultados da busca aparecerão aqui -->
+            </div>
+        </section>
+
+        <section class="apod-fixo">
+            <article class="card">
+                <h2>Descoberta do Dia</h2>
+                <p class="apod-intro">Todos os dias a NASA publica uma nova imagem astronômica.
+                   Confira a de hoje:</p>
+                <p id="apod-explicacao">Carregando a foto do dia...</p>
+                <img id="apod-imagem" alt="Foto Astronômica do Dia" style="display: none;">
+                <button id="botao-apod" onclick="carregarApod()">Atualizar Foto do Dia</button>
+            </article>
+        </section>
+
+        <section class="sobre-contato">
+            <article class="card" id="sobre">
+                <h2>Sobre Nós</h2>
+                <p>A Enciclopédia do Sistema Solar é um projeto feito para ajudar curiosos e estudantes
+                   a explorar planetas, luas e outros corpos celestes de forma simples e visual.</p>
+                <button id="botao-inscrever" onclick="inscrever()">Inscreva-se</button>
+                <p id="mensagem-inscricao"></p>
+            </article>
+
+            <article class="card" id="contato">
+                <h2>Fale com a Gente</h2>
+                <p>Encontrou algum erro ou tem uma sugestão? Envie uma mensagem.</p>
+                <form id="form-contato">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" rows="4" required></textarea>
+
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+                <p id="mensagem-contato"></p>
+            </article>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-location">
+            Brasil
+        </div>
+        <ul class="footer-links">
+            <li><a href="#sobre">Sobre Nós</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
