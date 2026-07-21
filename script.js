@@ -82,7 +82,7 @@ async function carregarApod(){
 
     try {
         // DEMO_KEY é uma chave pública de testes da própria NASA, com limite de uso por hora.
-        const resposta = await fetch("https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY");
+        const resposta = await fetch("https://api.nasa.gov/planetary/apod?api_key=ByHa0jzgPlEyOBAk9cY3e5b1DPitJg8l3n29uJyq");
         const dadosApod = await resposta.json();
 
         // Alguns dias o destaque é um vídeo, não uma imagem, então tratamos esse caso.
