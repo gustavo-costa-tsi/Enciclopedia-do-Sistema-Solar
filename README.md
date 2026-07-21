@@ -17,7 +17,7 @@ celestes do nosso Sistema Solar em um só lugar. O visitante pode:
 
 - HTML5
 - CSS3
-- JavaScript (Vanilla)
+- JavaScript
 - API NASA APOD (Astronomy Picture of the Day)
 - API MyMemory (tradução automática)
 
