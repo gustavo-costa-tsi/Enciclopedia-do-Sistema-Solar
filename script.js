@@ -56,12 +56,6 @@ function renderizarCards(dados){
     }
 }
 
-// ===== CTA "Inscreva-se" =====
-function inscrever(){
-    const mensagem = document.querySelector("#mensagem-inscricao");
-    mensagem.textContent = "Inscrição realizada com sucesso! Obrigado por se juntar a nós.";
-}
-
 // ===== Formulário de Contato =====
 const formContato = document.querySelector("#form-contato");
 

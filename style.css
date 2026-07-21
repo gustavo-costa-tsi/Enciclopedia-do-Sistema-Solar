@@ -333,7 +333,6 @@ article a:hover {
     resize: vertical;
 }
 
-#botao-inscrever,
 #form-contato button[type="submit"],
 #botao-apod {
     padding: 0.6rem 1.2rem;
@@ -348,14 +347,12 @@ article a:hover {
     width: fit-content;
 }
 
-#botao-inscrever:hover,
 #form-contato button[type="submit"]:hover,
 #botao-apod:hover {
     background-color: var(--primary-color);
     color: var(--bg-color);
 }
 
-#mensagem-inscricao,
 #mensagem-contato {
     margin-top: 0.75rem;
     color: var(--primary-color);
